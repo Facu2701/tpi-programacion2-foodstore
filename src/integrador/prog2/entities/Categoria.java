@@ -4,13 +4,14 @@
  */
 package integrador.prog2.entities;
 
+import integrador.prog2.config.Identificable;
 import java.time.LocalDateTime;
 
 /**
  *
  * @author facus
  */
-public class Categoria extends Base {
+public class Categoria extends Base{
 
     private String nombre;
     private String descripcion;
@@ -36,5 +37,20 @@ public class Categoria extends Base {
     public void setDescripcion(String descripcion) {
         this.descripcion = descripcion;
     }
+
+     @Override
+    public void setId(Long id) {
+       this.id = id;
+    }
+
+    @Override
+    public String toString() {
+        return "Id: " + id + "\n"
+                + "nombre:" + nombre + "\n"
+                + "descripcion: " + descripcion + "\n"
+                + "Estado: " + eliminado;
+    }
+
+    
 
 }

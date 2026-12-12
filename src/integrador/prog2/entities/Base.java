@@ -4,6 +4,7 @@
  */
 package integrador.prog2.entities;
 
+import integrador.prog2.config.Identificable;
 import java.time.LocalDateTime;
 import java.util.Objects;
 
@@ -11,11 +12,11 @@ import java.util.Objects;
  *
  * @author facus
  */
-public abstract class Base {
+public abstract class Base implements Identificable<Long> {
 
     Long id;
-    private boolean eliminado;
-    private LocalDateTime createdAt;
+    boolean eliminado;
+    LocalDateTime createdAt;
 
     public Base() {
     }

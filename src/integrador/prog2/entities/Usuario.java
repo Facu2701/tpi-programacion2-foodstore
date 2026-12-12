@@ -4,7 +4,7 @@
  */
 package integrador.prog2.entities;
 
-import integrador.prog2.config.Identificable;
+
 import integrador.prog2.enums.Rol;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -15,7 +15,7 @@ import java.util.List;
  *
  * @author facus
  */
-public class Usuario extends Base implements Identificable<Long> {
+public class Usuario extends Base{
 
     private String nombre;
     private String apellido;
@@ -92,19 +92,20 @@ public class Usuario extends Base implements Identificable<Long> {
     }
 
     @Override
-    public String toString() {
-        return "Usuario{" + "nombre=" + nombre + ", apellido=" + apellido + ", mail=" + mail + ", celular=" + celular + ", rol=" + rol + ", pedidos=" + pedidos.size() + '}';
-    }
-
-    @Override
     public void setId(Long id) {
-        this.id = id;
+       this.id = id;
     }
     
     @Override
-    public Long getId() {
-        return this.id;
+    public String toString() {
+        return "Id: " + id + "\n"
+                + "Nombre: " + nombre + "\n"
+                + "Apellido: " + apellido + "\n"
+                + "Mail=" + mail + "\n"
+                + "Celular=" + celular + "\n"
+                + "Rol: " + rol + "\n"
+                + "Pedidos: " + pedidos.size() + "\n"
+                + "Eliminado: " + eliminado;
     }
 
- 
 }

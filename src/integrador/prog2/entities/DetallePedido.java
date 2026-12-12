@@ -69,5 +69,9 @@ public class DetallePedido extends Base {
     public String toString() {
         return "DetallePedido{" + "cantidad=" + cantidad + ", subtotal=" + subtotal + ", producto=" + producto + '}';
     }
-
+    
+    @Override
+    public void setId(Long id) {
+        this.id = id;
+    }
 }

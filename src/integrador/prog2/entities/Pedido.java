@@ -87,4 +87,22 @@ public class Pedido extends Base implements Calculable {
             total += d.getSubtotal();
         }
     }
+
+    @Override
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    @Override
+    public String toString() {
+        return "Id: "+ id +"\n"
+                +"Fecha: " + fecha +"\n" 
+                +"Estado: " + estado +"\n"
+                +"Total: " + total +"\n" 
+                +"Forma de Pago: " + formaPago +"\n"
+                +"Detalles de Pedido: " + detallesPedido.size()+"\n"
+                +"Eliminado: "+ eliminado ;
+    }
+    
+    
 }

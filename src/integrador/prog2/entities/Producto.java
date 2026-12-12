@@ -82,8 +82,23 @@ public class Producto extends Base {
     public void setDisponible(Boolean disponible) {
         this.disponible = disponible;
     }
-
-
     
+     @Override
+    public void setId(Long id) {
+       this.id = id;
+    }
+
+    @Override
+    public String toString() {
+        return "Id: "+ id + "\n"
+                + "Nombre: " + nombre + "\n" 
+                + "precio: " + precio + "\n" 
+                + "Descripcion: " + descripcion +"\n"
+                + "Stock: " + stock + "\n" 
+                + "Imagen: " + imagen + "\n" 
+                + "Disponible: " + disponible + "\n" 
+                + "Categoria: " + categoria + "\n"
+                + "Eliminado: " + eliminado;
+    }
     
 }
